@@ -1,10 +1,12 @@
-# Live data: database, uploaded photos, CNIC scans and the encryption key. Never commit.
-data/
+# Demo data in data/ is committed on purpose (demo accounts and sample photos only).
+# Never commit the encryption key, CNIC scans, backups or SQLite temp files.
+secret.key
+data/private/*
+!data/private/.gitkeep
 backups/
-*.db
 *.db-wal
 *.db-shm
-secret.key
+*.db-journal
 
 # Local settings and secrets
 .env

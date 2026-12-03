@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ur-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apna Bazaar - Manual Guide</title>
+<style>
+body{font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1c2330;background:#fff}
+h1{font-size:30px;margin:0 0 4px}h2{margin:38px 0 8px;padding-top:14px;border-top:2px solid #e5e8ee;font-size:23px}h3{margin:22px 0 4px;font-size:18px}
+nav.toc{background:#f4f6fa;border-radius:10px;padding:12px 18px;columns:2}nav.toc a{display:block;color:#0b5fd7;text-decoration:none}
+code,kbd{background:#eef1f6;padding:1px 6px;border-radius:5px;font-size:14px}
+table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #d9dee7;padding:6px 10px;text-align:left;vertical-align:top;font-size:15px}th{background:#f4f6fa}
+.note{background:#fff7e0;border-left:4px solid #e0a800;padding:8px 14px;border-radius:6px;margin:12px 0}
+.tip{background:#e9f7ef;border-left:4px solid #2e9e5b;padding:8px 14px;border-radius:6px;margin:12px 0}
+.muted{color:#5d6675}
+@media print{h2{break-before:page}nav.toc{columns:1}}
+@media(max-width:600px){nav.toc{columns:1}}
+@media(prefers-color-scheme:dark){body{background:#12161d;color:#e4e8ef}nav.toc,th{background:#1c2230}td,th{border-color:#2d3546}code{background:#242c3b}nav.toc a{color:#7db2ff}h2{border-color:#2d3546}.note{background:#3a3217}.tip{background:#173324}}
+</style></head><body>
+<h1>Apna Bazaar - Manual Guide</h1>
+<p class="muted">Multi-vendor marketplace: Storefront + Seller Centre + Admin panel. Ye guide Roman Urdu mein hai; menu ke naam wahi hain jo screen par English mein dikhte hain.</p>
+
+<nav class="toc"><a href="#start">1. Chalana aur pehla login</a><a href="#roles">2. Teen sites</a><a href="#setup">3. Admin: shuru ki setting</a><a href="#seller-reg">4. Seller registration aur approval</a><a href="#catalog">5. Products, categories, commission</a><a href="#orders">6. Order ka safar</a><a href="#courier">7. Couriers</a><a href="#money">8. Paisay: payouts, invoices, courier dues</a><a href="#expenses">9. Expenses, accounts, reports, P&amp;L</a><a href="#cms">10. Storefront CMS</a><a href="#bulk">11. Bulk upload, export, backup</a><a href="#ranking">12. Storefront ranking</a><a href="#backup">13. Backup, doosra PC, deploy</a><a href="#ai">14. Claude ke saath kaam</a><a href="#limits">15. Hadood aur FAQ</a></nav>
+
+<h2 id="start">1. Chalana aur pehla login</h2>
+<ul>
+<li>Folder mein <code>Start Marketplace.bat</code> par double-click karein (Node.js 24+ chahiye; baghair kisi install ya npm ke chalta hai). Ya command: <code>node server/server.js</code>.</li>
+<li>Sites: Storefront <code>http://localhost:3000/</code>, Seller Centre <code>/seller</code>, Admin <code>/admin</code>.</li>
+<li>Demo logins: admin <code>admin@demo.pk</code> / <code>admin123</code>; seller <code>seller@demo.pk</code> / <code>seller123</code> (seller2, 4, 5, 6, 7 bhi); customer <code>customer@demo.pk</code> / <code>customer123</code>.</li>
+<li>Asli istemal se pehle demo accounts ke password badlein ya demo data ke baghair chalayein (<code>MP_DEMO=0</code>, khali <code>data/</code> folder).</li>
+<li>Sara data <code>data/</code> folder mein hai (database, photos, CNIC scans, <code>secret.key</code>).</li>
+</ul>
+<div class="note">Server wali window band karne se site band ho jati hai. Server ko apni window mein chalta rehne dein.</div>
+
+<h2 id="roles">2. Teen sites kis ke liye</h2>
+<table><tr><th>Site</th><th>Kaun</th><th>Kaam</th></tr>
+<tr><td>Storefront <code>/</code></td><td>Customers</td><td>Products dekhna, search, cart, COD order, order tracking, reviews, returns</td></tr>
+<tr><td>Seller Centre <code>/seller</code></td><td>Vendors</td><td>Apne products, stock, orders, shipments, returns, paisay, reports, vouchers, reviews</td></tr>
+<tr><td>Admin <code>/admin</code></td><td>Aap (marketplace owner)</td><td>Sab kuch: sellers approve, commission, couriers, payouts, expenses, reports, storefront</td></tr></table>
+<p>Vendor ko sirf apna data milta hai. Courier ki credentials, doosre sellers ka data aur admin ki cheezein seller ko kabhi nahi dikhti.</p>
+
+<h2 id="setup">3. Admin: shuru ki setting (<kbd>Settings</kbd>)</h2>
+<p>Pehle ye cheezein tay karein:</p>
+<ul>
+<li><b>Tax (fee_tax %)</b>: commission/fees par tax.</li>
+<li><b>Delivery charge bearer</b> aur <b>Return charge bearer</b>: courier ka delivery/return kharcha kaun uthaye (seller ya marketplace).</li>
+<li><b>Payout requires courier</b>: haan = marketplace se deliver hue orders ka payout tab banega jab courier paisay de chuka ho.</li>
+<li><b>Auto-approve products</b>: on ho to seller ke naye products seedha live; off ho to admin approve karta hai.</li>
+<li>Delivery fee, free-delivery limit waghera storefront ki settings isi jagah ya <kbd>Homepage &amp; site</kbd> mein hain.</li>
+</ul>
+
+<h2 id="seller-reg">4. Seller registration aur approval</h2>
+<ol>
+<li>Seller <code>/seller</code> par <b>Open a shop</b> dabata hai aur Daraz jaisa form bharta hai: shop ki maloomat, category, CNIC/NTN, bank account, cheque ki photo, address waghera.</li>
+<li>Admin: <kbd>Sellers</kbd> mein naya seller "pending" dikhta hai. Saari details aur private documents (CNIC, cheque) khol kar dekhein.</li>
+<li>Approve ya reject (wajah ke saath). Approve hone par seller kaam shuru kar sakta hai.</li>
+<li>Har seller ke liye <b>fulfilment model</b> tay hota hai (neeche paisay wala hissa) aur <b>vendor commission</b> alag se rakhi ja sakti hai.</li>
+</ol>
+
+<h2 id="catalog">5. Products, categories aur commission</h2>
+<h3>Seller side (Products)</h3>
+<ul>
+<li>Naya product: naam, category, brand, qeemat, sale price, stock, description, highlights, warranty, box contents, dimensions, weight, <b>photos (gallery)</b>.</li>
+<li>Product pehle "pending" mein jata hai (agar auto-approve off ho). Reject hone par wajah dikhti hai; theek kar ke save karein to dobara review ke liye chala jata hai.</li>
+<li><kbd>Inventory</kbd>: stock dekhna/badalna, low-stock alert, stock history.</li>
+</ul>
+<h3>Admin side</h3>
+<ul>
+<li><kbd>Products</kbd>: sab sellers ke products, approve/reject, aur <b>admin khud bhi kisi vendor ke naam par product add/edit</b> kar sakta hai.</li>
+<li><kbd>Categories &amp; commission</kbd>: category bana kar us ka commission % tay karein.</li>
+<li><b>Commission ka usool:</b> vendor-wise commission ho to wo, warna category wali commission lagti hai.</li>
+</ul>
+
+<h2 id="orders">6. Order ka safar</h2>
+<p>Customer order deta hai (COD) &rarr; seller ke paas <b>Pending</b> &rarr; <b>Ready to ship</b> &rarr; <b>Shipped</b> &rarr; <b>Delivered</b>. Rastay mein <b>Failed delivery</b>, <b>Cancelled</b>, <b>Returned</b> ho sakta hai.</p>
+<ul>
+<li>Seller: <kbd>Orders</kbd> mein order dekh kar pack karta/ready to ship karta hai; pending order ka SLA (time limit) dikhta hai. <kbd>Logistics</kbd> mein shipments aur tracking.</li>
+<li>Admin: <kbd>Orders</kbd> mein status ke tabs (All, Pending, Ready to ship, Shipped, Delivered, Failed delivery, Cancelled, Returned).</li>
+<li>Stock order ke mutabiq khud kam/wapis hota hai.</li>
+<li><b>Returns:</b> customer return mangta hai; seller/admin <kbd>Returns</kbd> mein approve/reject karta hai; refund ka hisaab ledger mein khud darj hota hai (admin: <kbd>Returns &amp; refunds</kbd>).</li>
+</ul>
+
+<h2 id="courier">7. Couriers (sirf admin)</h2>
+<p>Admin <kbd>Couriers</kbd> mein courier jorta hai. Vendor ko courier integrate karna ho to bhi admin hi us vendor ke naam par karta hai (vendor ke apne courier account alag rehte hain).</p>
+<table><tr><th>Qism</th><th>Kab</th></tr>
+<tr><td><b>Manual</b></td><td>Tracking number haath se likhna. Koi API nahi chahiye.</td></tr>
+<tr><td><b>Sandbox</b></td><td>Test/demo; asli courier ke baghair booking aur status ka tajurba.</td></tr>
+<tr><td><b>Ready-made: Leopards, PostEx</b></td><td>Sirf apni credentials daalein (form mein sidhay saadi maloomat). Booking, tracking, status khud.</td></tr>
+<tr><td><b>Custom API</b></td><td>Doosre couriers: unki guide ke mutabiq base URL, booking aur tracking ki settings.</td></tr></table>
+<ul>
+<li>Credentials encrypt ho kar save hoti hain aur sirf masked dikhti hain.</li>
+<li>Courier URL public https honi chahiye (private/local address refuse hote hain).</li>
+<li>Status har 5 minute mein khud sync hota hai, aur courier ka webhook bhi chalta hai.</li>
+<li>Test: <kbd>Preview booking request</kbd> se dekhein ke courier ko kya jayega.</li>
+</ul>
+<div class="note"><b>Zaroori:</b> Leopards aur PostEx ke connectors open-source code se bane hain aur sirf nakli (mock) servers par test hue hain. Asli account par pehle ek order se jaanch karein.</div>
+
+<h2 id="money">8. Paisay: payouts, invoices, courier dues</h2>
+<h3>Do tarah ke sellers</h3>
+<table><tr><th>Model</th><th>Delivery</th><th>Paisay</th></tr>
+<tr><td><b>Marketplace delivery</b> (<code>marketplace</code>)</td><td>Hamara courier</td><td>Courier customer se COD leta hai &rarr; hamein deta hai &rarr; hum seller ko <b>payout</b> dete hain (apna commission, tax, delivery/return charges kaat kar).</td></tr>
+<tr><td><b>Self delivery</b> (<code>self</code>)</td><td>Seller khud</td><td>Seller COD rakhta hai &rarr; hum us ke portal mein <b>commission invoice</b> (commission + tax) bhejte hain &rarr; wo order-wise hamein pay karta hai.</td></tr></table>
+<h3>Admin: <kbd>Vendor payouts</kbd></h3>
+<ul>
+<li>Seller ka balance (ledger) dekhna, payout banana aur "paid" mark karna, invoices banana/track karna.</li>
+<li>Har sale par commission, payment fee, tax, delivery/return charge, refund, adjustment alag entries mein darj hota hai; koi balance seedha edit nahi hota.</li>
+</ul>
+<h3>Admin: <kbd>Courier payments</kbd></h3>
+<ul>
+<li><b>Courier dues:</b> courier ne jitna COD jama kiya magar hamein diya nahi.</li>
+<li><b>Rate cards:</b> courier ke delivery/return charges.</li>
+<li><b>Settlements:</b> courier se paisay milne ka record; match hone par seller payout ke liye release ho jata hai.</li>
+</ul>
+<h3>Seller: <kbd>Finance &amp; Settlements</kbd></h3>
+<p>Apna balance, earnings ledger, payouts aur invoices, kaat-tarash ki tafseel (commission, tax, charges) aur settlement documents (print kar sakte hain).</p>
+
+<h2 id="expenses">9. Expenses, accounts, reports, Profit &amp; Loss</h2>
+<ul>
+<li><kbd>Expenses</kbd>: kharche darj karein (category, account, tareekh), dohrane wale (recurring) kharche bhi.</li>
+<li><kbd>Accounts &amp; cash</kbd>: bank/cash accounts aur cash book (paisay kahan aaye/gaye).</li>
+<li><kbd>Profit &amp; loss</kbd>: marketplace ka munafa-nuqsan (commission, charges, expenses ke saath), mahine/muddat ke hisaab se.</li>
+<li><kbd>All reports</kbd>: 20 reports (sales, orders, vendors, couriers, returns, tax, payouts waghera); filters aur CSV download. Seller ke paas apne data ki reports <kbd>Reports</kbd> mein.</li>
+</ul>
+<div class="note">Ye "ERP-lite" hisaab hai (operational accounting), mukammal double-entry general ledger nahi. Asli accounts ke liye apne accountant se milayein.</div>
+
+<h2 id="cms">10. Storefront CMS (admin)</h2>
+<ul>
+<li><kbd>Banners</kbd>: homepage ke slider banners (image, link, order).</li>
+<li><kbd>Pages</kbd>: About, Terms, Privacy, Help jaise pages.</li>
+<li><kbd>Homepage &amp; site</kbd>: announcement bar, homepage sections, contact aur footer ki maloomat.</li>
+</ul>
+
+<h2 id="bulk">11. Bulk upload, export aur backup</h2>
+<p>Seller Centre: <kbd>Import, export &amp; backup</kbd>. Admin: <kbd>Import &amp; export</kbd>.</p>
+<h3>Bulk product upload</h3>
+<ol>
+<li><b>Download sample file</b>. Usme products bharein. Excel mein <b>Save as CSV UTF-8</b> karein (.xlsx nahi chalti).</li>
+<li><b>Check file</b>: har row ka masla saaf likha aata hai, kuch save nahi hota.</li>
+<li><b>Import</b>: SKU naya &rarr; product ban jata hai; SKU maujood &rarr; update. Khali cell = purani value rehti hai. <code>sale_price</code> 0 = sale khatam. Stock exact quantity set karta hai.</li>
+<li>Columns: sku, name, category, brand, price, sale_price, stock, description, highlights, warranty, box_contents, dimensions, weight_kg, low_stock_at, image_urls, status. Admin ki file mein pehle <code>vendor</code> (shop ka naam).</li>
+<li>Photos: <code>image_urls</code> mein https links (<code>|</code> se alag, 8 tak). Photo na ho to product hidden draft banta hai. Photo 3 MB se chhoti, asli image honi chahiye.</li>
+<li>Seller ka naya product marketplace ke approval rule ke mutabiq pending ya live hota hai.</li>
+<li>Ek file mein 3000 rows tak.</li>
+</ol>
+<h3>Bulk editing</h3>
+<p><b>Export products</b> (status/category filter ke saath) &rarr; CSV mein qeemat/stock/text badlein &rarr; wapis import. Sirf badle hue cells update hote hain.</p>
+<h3>Exports</h3>
+<table><tr><th>Export</th><th>Kaun</th><th>Tafseel</th></tr>
+<tr><td>Orders</td><td>Seller (apne), Admin (sab)</td><td>Date, status, courier, vendor ke filter; order-wise ya item-wise layout</td></tr>
+<tr><td>Sellers</td><td>Admin</td><td>CNIC/bank columns sirf tick karne par</td></tr>
+<tr><td>Customers</td><td>Admin</td><td>Naam, rabta, orders, kharch</td></tr>
+<tr><td>Products</td><td>Seller, Admin</td><td>Import ke format mein</td></tr></table>
+<h3>Seller backup</h3>
+<p><b>Download my backup</b> ek ZIP deta hai: products.csv (dobara import ho sakta hai), orders, order items, earnings ledger, payouts/invoices, returns, reviews, vouchers, stock history, shop profile aur (chaho to) product photos. Is mein customers ka data aur bank tafseel hoti hai, mehfooz rakhein.</p>
+
+<h2 id="ranking">12. Storefront ranking</h2>
+<p>Search aur category pages par products ki tarteeb Daraz/Amazon jaisi hoti hai: har product ka score banta hai: haal ki sales (pichhle 7 aur 30 din sab se zyada ahem), conversion (views ke muqable orders), rating (kam reviews wale ko behtar hone ka dhoka nahi), seller ki karkardagi (waqt par shipping, kam cancel/return), content (photos, highlights, asli description), naya listing ka chhota boost, discount ka chhota boost; stock kam ho to neeche, khatam ho to sab se neeche. Search mein pehle text se mutabiqat (naam &gt; brand &gt; category &gt; description), phir ye score. Recommendations ("aap ko ye bhi pasand aa sakta hai") bhi isi engine se. Ranking ka code <code>server/ranking.js</code> mein hai.</p>
+
+<h2 id="backup">13. Backup, doosra PC aur deploy</h2>
+<ul>
+<li><b>Poore folder ka backup:</b> pura <code>marketplace</code> folder (data ke saath) USB/doosre PC par copy karein. Wahan Node.js 24+ ho to <code>Start Marketplace.bat</code> se wahi marketplace chal jati hai.</li>
+<li><b>Chalte server ka safe backup:</b> <code>node server/backup.js backups\naam</code>. Server chal raha ho to <code>data\marketplace.db</code> ko seedha copy/zip na karein (lock hota hai); is command ka istemal karein.</li>
+<li><code>secret.key</code> ke baghair courier ki saved credentials dobara nahi parh sakte. Ye file data ke saath rakhein (ya <code>MP_SECRET_KEY</code>).</li>
+<li><b>Deploy (internet par):</b> <code>DEPLOY.md</code> parhein (VPS, Docker, <code>.env.example</code> ke settings). Ye ek server + ek SQLite file ka system hai: chhote/darmiyane marketplace ke liye theek.</li>
+<li>Master copy: <code>D:\Claude Files\ApnaBazaar-Master.zip</code>.</li>
+<li>Database upgrade khud ho jata hai; purane data par naye version chalayein to sirf columns/tables add hote hain.</li>
+</ul>
+
+<h2 id="ai">14. Doosre PC par Claude ke saath kaam</h2>
+<p>Folder ko Claude Code (ya koi bhi aisa assistant jo files parh kar commands chala sake) mein kholein, kisi bhi account se. Wo <code>CLAUDE.md</code>, <code>README.txt</code>, <code>DEPLOY.md</code> parh kar samajh leta hai. Usay kahein: pehle backup le, tabdili kare, phir <code>node tests/run-all.js</code> chalaye (lagbhag 2 minute, nakli database par, asli data ko haath nahi lagata).</p>
+
+<h2 id="limits">15. Hadood aur aam sawal</h2>
+<table><tr><th>Sawal / masla</th><th>Jawab</th></tr>
+<tr><td>Online payment (card/JazzCash)?</td><td>Abhi nahi, sirf cash on delivery.</td></tr>
+<tr><td>Email/SMS aur "password bhool gaye"?</td><td>Abhi nahi. Admin password reset ke liye Claude se kahein ya database mein tabdili karwayein.</td></tr>
+<tr><td>Excel file (.xlsx) upload?</td><td>Nahi, CSV UTF-8. Excel mein "Save as" se CSV banayein.</td></tr>
+<tr><td>Import mein accents/urdu text bigar jaye</td><td>CSV UTF-8 (BOM ke saath) mein save karein.</td></tr>
+<tr><td>Product import ke baad nazar nahi aa raha</td><td>Ya pending approval mein hai ya photo na hone ki wajah se hidden draft. Admin <kbd>Products</kbd> check karein.</td></tr>
+<tr><td>Courier se paisay nahi aaye, seller payout nahi ban raha</td><td>"Payout requires courier" on hai; pehle <kbd>Courier payments</kbd> mein settlement darj karein.</td></tr>
+<tr><td>Sample products ki photos</td><td>DummyJSON ki test photos hain; asli sellers apni photos lagayein.</td></tr>
+<tr><td>Site dusre PC/mobile se kholni ho</td><td>Server wale PC ka IP: <code>http://IP:3000</code> (firewall allow karna pade ga) ya deploy karein.</td></tr>
+<tr><td>Kuch toot jaye</td><td>Pehle <code>backups\</code> se data wapis karein; phir <code>node tests/run-all.js</code> se jaanch.</td></tr></table>
+<p class="muted">Is guide ka Print/PDF: browser mein kholein aur Ctrl+P.</p>
+</body></html>

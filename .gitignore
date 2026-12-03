@@ -1,0 +1,20 @@
+# Live data: database, uploaded photos, CNIC scans and the encryption key. Never commit.
+data/
+backups/
+*.db
+*.db-wal
+*.db-shm
+secret.key
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Generated / system files
+node_modules/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

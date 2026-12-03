@@ -1,0 +1,14 @@
+{
+  "name": "apna-bazaar-marketplace",
+  "version": "1.0.0",
+  "description": "Multi-vendor marketplace: storefront, seller centre and admin panel. No npm dependencies.",
+  "private": true,
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "backup": "node server/backup.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

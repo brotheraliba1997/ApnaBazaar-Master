@@ -1,0 +1,2892 @@
+{
+ "source": "DummyJSON sample data (https://dummyjson.com). Placeholder photos for demos and testing.",
+ "fetched": "2026-11-17",
+ "usd_to_pkr": 280,
+ "products": [
+  {
+   "src_id": 123,
+   "name": "iPhone 13 Pro",
+   "brand": "Apple",
+   "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+   "warranty": "3 year warranty",
+   "weight": 8,
+   "dimensions": "13 x 14 x 5",
+   "stock": 56,
+   "images": [
+    "06f24077182631fc951c9bcc.webp",
+    "77232bdcb38a5d8964671a57.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-123",
+   "price": 309999,
+   "sale_price": null,
+   "highlights": "Brand: Apple\n3 year warranty\nPackage size: 13 x 14 x 5 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x iPhone 13 Pro"
+  },
+  {
+   "src_id": 124,
+   "name": "iPhone X",
+   "brand": "Apple",
+   "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+   "warranty": "3 months warranty",
+   "weight": 1,
+   "dimensions": "22 x 14 x 24",
+   "stock": 37,
+   "images": [
+    "2e8791bf3d7cdc4054ea7bbe.webp",
+    "d6b59f5a6cf6b7fd6621f5ef.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-124",
+   "price": 249999,
+   "sale_price": 204999,
+   "highlights": "Brand: Apple\n3 months warranty\nPackage size: 22 x 14 x 24 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x iPhone X"
+  },
+  {
+   "src_id": 125,
+   "name": "Oppo A57",
+   "brand": "Oppo",
+   "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+   "warranty": "Lifetime warranty",
+   "weight": 5,
+   "dimensions": "7 x 24 x 11",
+   "stock": 30,
+   "images": [
+    "6d59461e965efaf518df9457.webp",
+    "5f693525e2f4d6c0c3e55c78.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-125",
+   "price": 69999,
+   "sale_price": null,
+   "highlights": "Brand: Oppo\nLifetime warranty\nPackage size: 7 x 24 x 11 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Oppo A57"
+  },
+  {
+   "src_id": 126,
+   "name": "Oppo F19 Pro Plus",
+   "brand": "Oppo",
+   "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+   "warranty": "3 year warranty",
+   "weight": 6,
+   "dimensions": "7 x 8 x 25",
+   "stock": 78,
+   "images": [
+    "1e25dadcce95a8da9bfc9c08.webp",
+    "12b9a1612ea3dc4ccd264f83.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-126",
+   "price": 109999,
+   "sale_price": 90999,
+   "highlights": "Brand: Oppo\n3 year warranty\nPackage size: 7 x 8 x 25 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Oppo F19 Pro Plus"
+  },
+  {
+   "src_id": 128,
+   "name": "Realme C35",
+   "brand": "Realme",
+   "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+   "warranty": "3 year warranty",
+   "weight": 2,
+   "dimensions": "25 x 30 x 8",
+   "stock": 48,
+   "images": [
+    "fc188315f3394070da76d261.webp",
+    "f39d7d9ef0a430b79ddf147f.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-128",
+   "price": 41999,
+   "sale_price": 35499,
+   "highlights": "Brand: Realme\n3 year warranty\nPackage size: 25 x 30 x 8 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Realme C35"
+  },
+  {
+   "src_id": 129,
+   "name": "Realme X",
+   "brand": "Realme",
+   "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+   "warranty": "1 month warranty",
+   "weight": 4,
+   "dimensions": "26 x 13 x 21",
+   "stock": 30,
+   "images": [
+    "683fdcee3f03351eb1069da5.webp",
+    "c61ae8f06ebf303a1608b314.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-129",
+   "price": 83999,
+   "sale_price": null,
+   "highlights": "Brand: Realme\n1 month warranty\nPackage size: 26 x 13 x 21 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Realme X"
+  },
+  {
+   "src_id": 132,
+   "name": "Samsung Galaxy S8",
+   "brand": "Samsung",
+   "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+   "warranty": "2 year warranty",
+   "weight": 6,
+   "dimensions": "23 x 16 x 27",
+   "stock": 30,
+   "images": [
+    "f8b16c7bfeb87e59c20d7cc9.webp",
+    "7f19c4453db67943ee13eb1c.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-132",
+   "price": 139999,
+   "sale_price": 114999,
+   "highlights": "Brand: Samsung\n2 year warranty\nPackage size: 23 x 16 x 27 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Samsung Galaxy S8"
+  },
+  {
+   "src_id": 133,
+   "name": "Samsung Galaxy S10",
+   "brand": "Samsung",
+   "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+   "warranty": "No warranty",
+   "weight": 9,
+   "dimensions": "27 x 27 x 15",
+   "stock": 30,
+   "images": [
+    "39fa985f71ec57dd27646766.webp",
+    "b312b3f8c55911f905ce39d0.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-133",
+   "price": 194999,
+   "sale_price": null,
+   "highlights": "Brand: Samsung\nPackage size: 27 x 27 x 15 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Samsung Galaxy S10"
+  },
+  {
+   "src_id": 134,
+   "name": "Vivo S1",
+   "brand": "Vivo",
+   "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+   "warranty": "6 months warranty",
+   "weight": 4,
+   "dimensions": "14 x 7 x 12",
+   "stock": 50,
+   "images": [
+    "04ec5253d554b6329753e8ec.webp",
+    "9236769c4b9094a14f54cdb1.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-134",
+   "price": 69999,
+   "sale_price": null,
+   "highlights": "Brand: Vivo\n6 months warranty\nPackage size: 14 x 7 x 12 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Vivo S1"
+  },
+  {
+   "src_id": 136,
+   "name": "Vivo X21",
+   "brand": "Vivo",
+   "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
+   "warranty": "1 year warranty",
+   "weight": 10,
+   "dimensions": "22 x 28 x 22",
+   "stock": 30,
+   "images": [
+    "f9d5e2e0f1829418b926e18d.webp",
+    "d6d892b827f5f34907f55822.webp"
+   ],
+   "shop": "gadget",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-136",
+   "price": 139999,
+   "sale_price": 114999,
+   "highlights": "Brand: Vivo\n1 year warranty\nPackage size: 22 x 28 x 22 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Vivo X21"
+  },
+  {
+   "src_id": 159,
+   "name": "iPad Mini 2021 Starlight",
+   "brand": "Apple",
+   "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+   "warranty": "2 year warranty",
+   "weight": 5,
+   "dimensions": "17 x 30 x 5",
+   "stock": 47,
+   "images": [
+    "a461338e5dd4ccf096a2e96c.webp",
+    "73e3ace4a5b2e47b48b6bec2.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-159",
+   "price": 139999,
+   "sale_price": null,
+   "highlights": "Brand: Apple\n2 year warranty\nPackage size: 17 x 30 x 5 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x iPad Mini 2021 Starlight"
+  },
+  {
+   "src_id": 160,
+   "name": "Samsung Galaxy Tab S8 Plus Grey",
+   "brand": "Samsung",
+   "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+   "warranty": "3 months warranty",
+   "weight": 1,
+   "dimensions": "6 x 27 x 26",
+   "stock": 62,
+   "images": [
+    "40dcaf1d14eaaf2c78f03f27.webp",
+    "8e3ce774c020ce039d3f774c.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-160",
+   "price": 169999,
+   "sale_price": 144999,
+   "highlights": "Brand: Samsung\n3 months warranty\nPackage size: 6 x 27 x 26 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Samsung Galaxy Tab S8 Plus Grey"
+  },
+  {
+   "src_id": 161,
+   "name": "Samsung Galaxy Tab White",
+   "brand": "Samsung",
+   "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+   "warranty": "3 months warranty",
+   "weight": 5,
+   "dimensions": "15 x 12 x 5",
+   "stock": 92,
+   "images": [
+    "6da591bd3d1f1b62547a8b14.webp",
+    "49403b6872ef05234e3e113e.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-161",
+   "price": 97999,
+   "sale_price": 79999,
+   "highlights": "Brand: Samsung\n3 months warranty\nPackage size: 15 x 12 x 5 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Samsung Galaxy Tab White"
+  },
+  {
+   "src_id": 78,
+   "name": "Apple MacBook Pro 14 Inch Space Grey",
+   "brand": "Apple",
+   "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+   "warranty": "3 year warranty",
+   "weight": 9,
+   "dimensions": "20 x 15 x 10",
+   "stock": 30,
+   "images": [
+    "3b36d2ad6f0c1c8f644e9231.webp",
+    "012d8ae7333016fb999f6202.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-78",
+   "price": 559999,
+   "sale_price": null,
+   "highlights": "Brand: Apple\n3 year warranty\nPackage size: 20 x 15 x 10 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Apple MacBook Pro 14 Inch Space Grey"
+  },
+  {
+   "src_id": 80,
+   "name": "Huawei Matebook X Pro",
+   "brand": "Huawei",
+   "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+   "warranty": "No warranty",
+   "weight": 9,
+   "dimensions": "18 x 17 x 23",
+   "stock": 75,
+   "images": [
+    "22dd845004887ce6fbdb40d0.webp",
+    "c5e9eb087e3b28c9afdd3cbc.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-80",
+   "price": 389999,
+   "sale_price": null,
+   "highlights": "Brand: Huawei\nPackage size: 18 x 17 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Huawei Matebook X Pro"
+  },
+  {
+   "src_id": 82,
+   "name": "New DELL XPS 13 9300 Laptop",
+   "brand": "Dell",
+   "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+   "warranty": "2 year warranty",
+   "weight": 2,
+   "dimensions": "14 x 21 x 29",
+   "stock": 74,
+   "images": [
+    "88b0495a1b53bc6e54a1e065.webp",
+    "e3c2a7b110893f03e5e4de43.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-82",
+   "price": 419999,
+   "sale_price": null,
+   "highlights": "Brand: Dell\n2 year warranty\nPackage size: 14 x 21 x 29 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x New DELL XPS 13 9300 Laptop"
+  },
+  {
+   "src_id": 99,
+   "name": "Amazon Echo Plus",
+   "brand": "Amazon",
+   "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+   "warranty": "6 months warranty",
+   "weight": 5,
+   "dimensions": "13 x 27 x 15",
+   "stock": 61,
+   "images": [
+    "0f022b02754078485803cfdd.webp",
+    "fd424b98221b0b8bbaa1902d.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-99",
+   "price": 27999,
+   "sale_price": 24499,
+   "highlights": "Brand: Amazon\n6 months warranty\nPackage size: 13 x 27 x 15 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Amazon Echo Plus"
+  },
+  {
+   "src_id": 100,
+   "name": "Apple Airpods",
+   "brand": "Apple",
+   "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+   "warranty": "3 year warranty",
+   "weight": 4,
+   "dimensions": "26 x 12 x 18",
+   "stock": 67,
+   "images": [
+    "e83f346cd48bfe7a9f37ef6a.webp",
+    "35e1f42097e97c9af9b1e64a.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-100",
+   "price": 36499,
+   "sale_price": 30499,
+   "highlights": "Brand: Apple\n3 year warranty\nPackage size: 26 x 12 x 18 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Apple Airpods"
+  },
+  {
+   "src_id": 101,
+   "name": "Apple AirPods Max Silver",
+   "brand": "Apple",
+   "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+   "warranty": "No warranty",
+   "weight": 2,
+   "dimensions": "25 x 28 x 15",
+   "stock": 59,
+   "images": [
+    "9a6a574dabce967970e1d6a6.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-101",
+   "price": 154999,
+   "sale_price": 134999,
+   "highlights": "Brand: Apple\nPackage size: 25 x 28 x 15 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Apple AirPods Max Silver"
+  },
+  {
+   "src_id": 106,
+   "name": "Apple Watch Series 4 Gold",
+   "brand": "Apple",
+   "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+   "warranty": "6 months warranty",
+   "weight": 6,
+   "dimensions": "28 x 7 x 28",
+   "stock": 33,
+   "images": [
+    "59cf28df14faa1a6a32b258a.webp",
+    "3fc944d8da8d539169f6fe43.webp"
+   ],
+   "shop": "gadget",
+   "category": "Electronics",
+   "sku": "SMP-106",
+   "price": 97999,
+   "sale_price": 85999,
+   "highlights": "Brand: Apple\n6 months warranty\nPackage size: 28 x 7 x 28 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Apple Watch Series 4 Gold"
+  },
+  {
+   "src_id": 102,
+   "name": "Apple Airpower Wireless Charger",
+   "brand": "Apple",
+   "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+   "warranty": "2 year warranty",
+   "weight": 5,
+   "dimensions": "25 x 11 x 25",
+   "stock": 30,
+   "images": [
+    "300cd4fc3934bb15ce1fa516.webp"
+   ],
+   "shop": "raza",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-102",
+   "price": 22499,
+   "sale_price": null,
+   "highlights": "Brand: Apple\n2 year warranty\nPackage size: 25 x 11 x 25 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Apple Airpower Wireless Charger"
+  },
+  {
+   "src_id": 109,
+   "name": "Monopod",
+   "brand": "TechGear",
+   "description": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
+   "warranty": "1 year warranty",
+   "weight": 10,
+   "dimensions": "9 x 21 x 13",
+   "stock": 48,
+   "images": [
+    "7bf42619eab8575c3a778174.webp",
+    "494de72b56fc23851a26ec7f.webp"
+   ],
+   "shop": "raza",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-109",
+   "price": 5599,
+   "sale_price": null,
+   "highlights": "Brand: TechGear\n1 year warranty\nPackage size: 9 x 21 x 13 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Monopod"
+  },
+  {
+   "src_id": 110,
+   "name": "Selfie Lamp with iPhone",
+   "brand": "GadgetMaster",
+   "description": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
+   "warranty": "Lifetime warranty",
+   "weight": 10,
+   "dimensions": "5 x 23 x 14",
+   "stock": 58,
+   "images": [
+    "ee48f2fa5b11ef13b3a99f05.webp"
+   ],
+   "shop": "raza",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-110",
+   "price": 4199,
+   "sale_price": 3399,
+   "highlights": "Brand: GadgetMaster\nLifetime warranty\nPackage size: 5 x 23 x 14 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Selfie Lamp with iPhone"
+  },
+  {
+   "src_id": 111,
+   "name": "Selfie Stick Monopod",
+   "brand": "SnapTech",
+   "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+   "warranty": "3 year warranty",
+   "weight": 2,
+   "dimensions": "25 x 21 x 26",
+   "stock": 30,
+   "images": [
+    "6ef83bf336d051e144307c88.webp"
+   ],
+   "shop": "raza",
+   "category": "Mobiles & Accessories",
+   "sku": "SMP-111",
+   "price": 3649,
+   "sale_price": 2949,
+   "highlights": "Brand: SnapTech\n3 year warranty\nPackage size: 25 x 21 x 26 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Selfie Stick Monopod"
+  },
+  {
+   "src_id": 142,
+   "name": "Cricket Ball",
+   "brand": "",
+   "description": "The Cricket Ball is a hard leather ball used in the sport of cricket. It is bowled and batted in the game, and its hardness and seam contribute to the dynamics of cricket play.",
+   "warranty": "3 year warranty",
+   "weight": 7,
+   "dimensions": "29 x 18 x 21",
+   "stock": 30,
+   "images": [
+    "b4e63f966673cc599726160d.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-142",
+   "price": 3649,
+   "sale_price": null,
+   "highlights": "3 year warranty\nPackage size: 29 x 18 x 21 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Cricket Ball"
+  },
+  {
+   "src_id": 144,
+   "name": "Cricket Helmet",
+   "brand": "",
+   "description": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
+   "warranty": "Lifetime warranty",
+   "weight": 10,
+   "dimensions": "6 x 22 x 6",
+   "stock": 30,
+   "images": [
+    "e414ebaf2c24d98ef2cfbf2c.webp",
+    "ae1e3a080baca09bb98bfb8b.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-144",
+   "price": 12499,
+   "sale_price": null,
+   "highlights": "Lifetime warranty\nPackage size: 6 x 22 x 6 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Cricket Helmet"
+  },
+  {
+   "src_id": 145,
+   "name": "Cricket Wicket",
+   "brand": "",
+   "description": "The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket. Batsmen aim to protect the wicket while scoring runs.",
+   "warranty": "3 months warranty",
+   "weight": 5,
+   "dimensions": "16 x 23 x 15",
+   "stock": 30,
+   "images": [
+    "731c37253675ddee60d46f77.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-145",
+   "price": 8399,
+   "sale_price": 6999,
+   "highlights": "3 months warranty\nPackage size: 16 x 23 x 15 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Cricket Wicket"
+  },
+  {
+   "src_id": 146,
+   "name": "Feather Shuttlecock",
+   "brand": "",
+   "description": "The Feather Shuttlecock is used in the sport of badminton. It features natural feathers and is designed for high-speed play, providing stability and accuracy during matches.",
+   "warranty": "3 year warranty",
+   "weight": 4,
+   "dimensions": "20 x 19 x 24",
+   "stock": 95,
+   "images": [
+    "455bee1403e6ea2262d84ce4.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-146",
+   "price": 1699,
+   "sale_price": null,
+   "highlights": "3 year warranty\nPackage size: 20 x 19 x 24 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Feather Shuttlecock"
+  },
+  {
+   "src_id": 147,
+   "name": "Football",
+   "brand": "",
+   "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+   "warranty": "Lifetime warranty",
+   "weight": 1,
+   "dimensions": "29 x 12 x 23",
+   "stock": 96,
+   "images": [
+    "05210479f5c2d72eb7f47452.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-147",
+   "price": 5049,
+   "sale_price": null,
+   "highlights": "Lifetime warranty\nPackage size: 29 x 12 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Football"
+  },
+  {
+   "src_id": 140,
+   "name": "Basketball",
+   "brand": "",
+   "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+   "warranty": "1 year warranty",
+   "weight": 7,
+   "dimensions": "28 x 19 x 11",
+   "stock": 75,
+   "images": [
+    "7b5520b9d972603541767b6d.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-140",
+   "price": 4199,
+   "sale_price": null,
+   "highlights": "1 year warranty\nPackage size: 28 x 19 x 11 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Basketball"
+  },
+  {
+   "src_id": 153,
+   "name": "Volleyball",
+   "brand": "",
+   "description": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
+   "warranty": "1 week warranty",
+   "weight": 3,
+   "dimensions": "17 x 10 x 20",
+   "stock": 30,
+   "images": [
+    "c4a06a780387084b583eece5.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-153",
+   "price": 3349,
+   "sale_price": 2949,
+   "highlights": "1 week warranty\nPackage size: 17 x 10 x 20 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Volleyball"
+  },
+  {
+   "src_id": 151,
+   "name": "Tennis Ball",
+   "brand": "",
+   "description": "The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with tennis rackets during matches or practice sessions.",
+   "warranty": "5 year warranty",
+   "weight": 3,
+   "dimensions": "8 x 12 x 20",
+   "stock": 30,
+   "images": [
+    "fcacbc767e90685b0e3987ee.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-151",
+   "price": 1949,
+   "sale_price": null,
+   "highlights": "5 year warranty\nPackage size: 8 x 12 x 20 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Tennis Ball"
+  },
+  {
+   "src_id": 152,
+   "name": "Tennis Racket",
+   "brand": "",
+   "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+   "warranty": "5 year warranty",
+   "weight": 7,
+   "dimensions": "18 x 19 x 16",
+   "stock": 30,
+   "images": [
+    "ff4789927381dfb8b8681a70.webp"
+   ],
+   "shop": "raza",
+   "category": "Sports & Outdoor",
+   "sku": "SMP-152",
+   "price": 13999,
+   "sale_price": 11499,
+   "highlights": "5 year warranty\nPackage size: 18 x 19 x 16 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Tennis Racket"
+  },
+  {
+   "src_id": 177,
+   "name": "Black Women's Gown",
+   "brand": "",
+   "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+   "warranty": "Lifetime warranty",
+   "weight": 2,
+   "dimensions": "8 x 26 x 9",
+   "stock": 30,
+   "images": [
+    "b3ffd97dc7bf47c2593e86e0.webp",
+    "9f439cbfb791b3769ace3d6c.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-177",
+   "price": 36499,
+   "sale_price": null,
+   "highlights": "Lifetime warranty\nPackage size: 8 x 26 x 9 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Black Women's Gown"
+  },
+  {
+   "src_id": 179,
+   "name": "Corset With Black Skirt",
+   "brand": "",
+   "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+   "warranty": "1 month warranty",
+   "weight": 7,
+   "dimensions": "18 x 24 x 28",
+   "stock": 33,
+   "images": [
+    "7b56675140f748154fe68cbf.webp",
+    "b490f319b09df4f8cadc129a.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-179",
+   "price": 22499,
+   "sale_price": 18999,
+   "highlights": "1 month warranty\nPackage size: 18 x 24 x 28 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Corset With Black Skirt"
+  },
+  {
+   "src_id": 180,
+   "name": "Dress Pea",
+   "brand": "",
+   "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+   "warranty": "2 year warranty",
+   "weight": 1,
+   "dimensions": "29 x 13 x 21",
+   "stock": 30,
+   "images": [
+    "5792a25be7a5821ad6f37091.webp",
+    "04c009df60bcdd13e00f904e.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-180",
+   "price": 13999,
+   "sale_price": 11499,
+   "highlights": "2 year warranty\nPackage size: 29 x 13 x 21 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Dress Pea"
+  },
+  {
+   "src_id": 181,
+   "name": "Marni Red & Black Suit",
+   "brand": "",
+   "description": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and black tones, it showcases a modern design for a bold and confident look.",
+   "warranty": "5 year warranty",
+   "weight": 3,
+   "dimensions": "26 x 25 x 10",
+   "stock": 62,
+   "images": [
+    "f18bd9aef7b8bccae7983d2f.webp",
+    "4faaf822cda3fffd5987e326.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-181",
+   "price": 50499,
+   "sale_price": 40999,
+   "highlights": "5 year warranty\nPackage size: 26 x 25 x 10 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Marni Red & Black Suit"
+  },
+  {
+   "src_id": 185,
+   "name": "Black & Brown Slipper",
+   "brand": "Comfort Trends",
+   "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+   "warranty": "Lifetime warranty",
+   "weight": 5,
+   "dimensions": "21 x 17 x 26",
+   "stock": 30,
+   "images": [
+    "62de05243b1860434ca84a7a.webp",
+    "2d937b59e2699d10c0c91ce5.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-185",
+   "price": 5599,
+   "sale_price": null,
+   "highlights": "Brand: Comfort Trends\nLifetime warranty\nPackage size: 21 x 17 x 26 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Black & Brown Slipper"
+  },
+  {
+   "src_id": 186,
+   "name": "Calvin Klein Heel Shoes",
+   "brand": "Calvin Klein",
+   "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+   "warranty": "2 year warranty",
+   "weight": 6,
+   "dimensions": "29 x 21 x 21",
+   "stock": 93,
+   "images": [
+    "427dc4ba4e3887751e9f4592.webp",
+    "f794c0c0faee75990dd57b99.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-186",
+   "price": 22499,
+   "sale_price": null,
+   "highlights": "Brand: Calvin Klein\n2 year warranty\nPackage size: 29 x 21 x 21 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Calvin Klein Heel Shoes"
+  },
+  {
+   "src_id": 187,
+   "name": "Golden Shoes Woman",
+   "brand": "Fashion Diva",
+   "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+   "warranty": "6 months warranty",
+   "weight": 4,
+   "dimensions": "16 x 9 x 20",
+   "stock": 88,
+   "images": [
+    "5d511e94bb88681b7385670c.webp",
+    "832a0a43989f6be49d587e3f.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-187",
+   "price": 13999,
+   "sale_price": 11999,
+   "highlights": "Brand: Fashion Diva\n6 months warranty\nPackage size: 16 x 9 x 20 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Golden Shoes Woman"
+  },
+  {
+   "src_id": 188,
+   "name": "Pampi Shoes",
+   "brand": "Pampi",
+   "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+   "warranty": "No warranty",
+   "weight": 7,
+   "dimensions": "29 x 16 x 23",
+   "stock": 49,
+   "images": [
+    "dc35b1cef06c8ff75d32b2eb.webp",
+    "619d6e76ae9731d08871f7dc.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-188",
+   "price": 8399,
+   "sale_price": 7199,
+   "highlights": "Brand: Pampi\nPackage size: 29 x 16 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Pampi Shoes"
+  },
+  {
+   "src_id": 189,
+   "name": "Red Shoes",
+   "brand": "Fashion Express",
+   "description": "The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, these shoes add a pop of color and style to your wardrobe.",
+   "warranty": "No warranty",
+   "weight": 10,
+   "dimensions": "15 x 23 x 12",
+   "stock": 30,
+   "images": [
+    "feacf0fe151af01d12ed8ded.webp",
+    "7a935e1c5fb847a2d03880fb.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-189",
+   "price": 9799,
+   "sale_price": 8049,
+   "highlights": "Brand: Fashion Express\nPackage size: 15 x 23 x 12 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Red Shoes"
+  },
+  {
+   "src_id": 172,
+   "name": "Blue Women's Handbag",
+   "brand": "Fashionista",
+   "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+   "warranty": "1 year warranty",
+   "weight": 7,
+   "dimensions": "14 x 26 x 12",
+   "stock": 76,
+   "images": [
+    "afa8c1dad8724e977f761ec9.webp",
+    "e8b04d148c42071ac3e346d4.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-172",
+   "price": 13999,
+   "sale_price": 11499,
+   "highlights": "Brand: Fashionista\n1 year warranty\nPackage size: 14 x 26 x 12 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Blue Women's Handbag"
+  },
+  {
+   "src_id": 173,
+   "name": "Heshe Women's Leather Bag",
+   "brand": "Heshe",
+   "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+   "warranty": "5 year warranty",
+   "weight": 3,
+   "dimensions": "29 x 7 x 21",
+   "stock": 99,
+   "images": [
+    "f764760f4977296dff56bd68.webp",
+    "171db41eef4802c46d5ed879.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-173",
+   "price": 36499,
+   "sale_price": null,
+   "highlights": "Brand: Heshe\n5 year warranty\nPackage size: 29 x 7 x 21 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Heshe Women's Leather Bag"
+  },
+  {
+   "src_id": 175,
+   "name": "White Faux Leather Backpack",
+   "brand": "Urban Chic",
+   "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+   "warranty": "2 year warranty",
+   "weight": 7,
+   "dimensions": "14 x 29 x 23",
+   "stock": 39,
+   "images": [
+    "8357963fb583636a805bab75.webp",
+    "e37fac324893954933c0808b.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-175",
+   "price": 10999,
+   "sale_price": 9499,
+   "highlights": "Brand: Urban Chic\n2 year warranty\nPackage size: 14 x 29 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x White Faux Leather Backpack"
+  },
+  {
+   "src_id": 176,
+   "name": "Women Handbag Black",
+   "brand": "Elegance Collection",
+   "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+   "warranty": "Lifetime warranty",
+   "weight": 6,
+   "dimensions": "30 x 16 x 12",
+   "stock": 30,
+   "images": [
+    "a04bc4edc401c3e70c43ae4b.webp",
+    "ab461e3b82a84da21113b806.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-176",
+   "price": 16999,
+   "sale_price": null,
+   "highlights": "Brand: Elegance Collection\nLifetime warranty\nPackage size: 30 x 16 x 12 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Women Handbag Black"
+  },
+  {
+   "src_id": 182,
+   "name": "Green Crystal Earring",
+   "brand": "",
+   "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+   "warranty": "5 year warranty",
+   "weight": 2,
+   "dimensions": "15 x 13 x 23",
+   "stock": 54,
+   "images": [
+    "b8132a84e9eb126b20ff4b88.webp",
+    "ce79126b58d5c13b4c2a0d7f.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-182",
+   "price": 8399,
+   "sale_price": 7099,
+   "highlights": "5 year warranty\nPackage size: 15 x 13 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Green Crystal Earring"
+  },
+  {
+   "src_id": 183,
+   "name": "Green Oval Earring",
+   "brand": "",
+   "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+   "warranty": "3 months warranty",
+   "weight": 10,
+   "dimensions": "8 x 6 x 6",
+   "stock": 73,
+   "images": [
+    "67e1dc5d39db99d3d5f530a2.webp",
+    "13914880c046d44ae9847b85.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-183",
+   "price": 6999,
+   "sale_price": 5949,
+   "highlights": "3 months warranty\nPackage size: 8 x 6 x 6 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Green Oval Earring"
+  },
+  {
+   "src_id": 184,
+   "name": "Tropical Earring",
+   "brand": "",
+   "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+   "warranty": "3 year warranty",
+   "weight": 3,
+   "dimensions": "15 x 16 x 16",
+   "stock": 30,
+   "images": [
+    "41a54f5610825de1c7901c03.webp",
+    "76c67967b430e207da59ceb3.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-184",
+   "price": 5599,
+   "sale_price": null,
+   "highlights": "3 year warranty\nPackage size: 15 x 16 x 16 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Tropical Earring"
+  },
+  {
+   "src_id": 194,
+   "name": "Women's Wrist Watch",
+   "brand": "Fashion Co.",
+   "description": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
+   "warranty": "1 year warranty",
+   "weight": 1,
+   "dimensions": "26 x 22 x 22",
+   "stock": 30,
+   "images": [
+    "52bbb580212a57a8bbb3d444.webp",
+    "7e2f5ced4eff24611ad011f3.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-194",
+   "price": 36499,
+   "sale_price": 31999,
+   "highlights": "Brand: Fashion Co.\n1 year warranty\nPackage size: 26 x 22 x 22 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Women's Wrist Watch"
+  },
+  {
+   "src_id": 162,
+   "name": "Blue Frock",
+   "brand": "",
+   "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+   "warranty": "Lifetime warranty",
+   "weight": 5,
+   "dimensions": "24 x 9 x 6",
+   "stock": 52,
+   "images": [
+    "28840937b4951fa4cd285d89.webp",
+    "182f4254e931621a5cf6e386.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-162",
+   "price": 8399,
+   "sale_price": 7399,
+   "highlights": "Lifetime warranty\nPackage size: 24 x 9 x 6 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Blue Frock"
+  },
+  {
+   "src_id": 165,
+   "name": "Short Frock",
+   "brand": "",
+   "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+   "warranty": "1 year warranty",
+   "weight": 10,
+   "dimensions": "24 x 28 x 7",
+   "stock": 30,
+   "images": [
+    "0caafb7b0e774f2f52890d15.webp",
+    "09b705ee4205c2fdc72c2d43.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-165",
+   "price": 6999,
+   "sale_price": 6049,
+   "highlights": "1 year warranty\nPackage size: 24 x 28 x 7 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Short Frock"
+  },
+  {
+   "src_id": 166,
+   "name": "Tartan Dress",
+   "brand": "",
+   "description": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
+   "warranty": "1 month warranty",
+   "weight": 8,
+   "dimensions": "23 x 13 x 12",
+   "stock": 73,
+   "images": [
+    "67ac34837d13cbbc8540cac4.webp",
+    "3fa90c7fc16108ea2c48c6ed.webp"
+   ],
+   "shop": "sana",
+   "category": "Fashion",
+   "sku": "SMP-166",
+   "price": 10999,
+   "sale_price": 9749,
+   "highlights": "1 month warranty\nPackage size: 23 x 13 x 12 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Tartan Dress"
+  },
+  {
+   "src_id": 1,
+   "name": "Essence Mascara Lash Princess",
+   "brand": "Essence",
+   "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+   "warranty": "1 week warranty",
+   "weight": 4,
+   "dimensions": "15 x 23 x 13",
+   "stock": 99,
+   "images": [
+    "9d0c78db2aeef6e8e0fba5ca.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-1",
+   "price": 2799,
+   "sale_price": null,
+   "highlights": "Brand: Essence\n1 week warranty\nPackage size: 15 x 23 x 13 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Essence Mascara Lash Princess"
+  },
+  {
+   "src_id": 2,
+   "name": "Eyeshadow Palette with Mirror",
+   "brand": "Glamour Beauty",
+   "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+   "warranty": "1 year warranty",
+   "weight": 9,
+   "dimensions": "9 x 28 x 22",
+   "stock": 34,
+   "images": [
+    "463c777bf04415b30b2c8dab.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-2",
+   "price": 5599,
+   "sale_price": 4599,
+   "highlights": "Brand: Glamour Beauty\n1 year warranty\nPackage size: 9 x 28 x 22 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Eyeshadow Palette with Mirror"
+  },
+  {
+   "src_id": 3,
+   "name": "Powder Canister",
+   "brand": "Velvet Touch",
+   "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+   "warranty": "3 months warranty",
+   "weight": 8,
+   "dimensions": "29 x 21 x 28",
+   "stock": 89,
+   "images": [
+    "20e431fd22a01612f0890df7.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-3",
+   "price": 4199,
+   "sale_price": null,
+   "highlights": "Brand: Velvet Touch\n3 months warranty\nPackage size: 29 x 21 x 28 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Powder Canister"
+  },
+  {
+   "src_id": 4,
+   "name": "Red Lipstick",
+   "brand": "Chic Cosmetics",
+   "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+   "warranty": "3 year warranty",
+   "weight": 1,
+   "dimensions": "18 x 22 x 28",
+   "stock": 91,
+   "images": [
+    "69d3f214c7d2bac5518ec9e0.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-4",
+   "price": 3649,
+   "sale_price": 3199,
+   "highlights": "Brand: Chic Cosmetics\n3 year warranty\nPackage size: 18 x 22 x 28 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Red Lipstick"
+  },
+  {
+   "src_id": 5,
+   "name": "Red Nail Polish",
+   "brand": "Nail Couture",
+   "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+   "warranty": "1 month warranty",
+   "weight": 8,
+   "dimensions": "22 x 30 x 16",
+   "stock": 79,
+   "images": [
+    "186d7c4b066d5602c8a18a24.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-5",
+   "price": 2499,
+   "sale_price": null,
+   "highlights": "Brand: Nail Couture\n1 month warranty\nPackage size: 22 x 30 x 16 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Red Nail Polish"
+  },
+  {
+   "src_id": 118,
+   "name": "Attitude Super Leaves Hand Soap",
+   "brand": "Attitude",
+   "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+   "warranty": "6 months warranty",
+   "weight": 1,
+   "dimensions": "14 x 17 x 8",
+   "stock": 94,
+   "images": [
+    "cf941dedd4d0c270edae0614.webp",
+    "5581fa0b79da3a6eb1e966bb.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-118",
+   "price": 2499,
+   "sale_price": 2049,
+   "highlights": "Brand: Attitude\n6 months warranty\nPackage size: 14 x 17 x 8 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Attitude Super Leaves Hand Soap"
+  },
+  {
+   "src_id": 120,
+   "name": "Vaseline Men Body and Face Lotion",
+   "brand": "Vaseline",
+   "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+   "warranty": "Lifetime warranty",
+   "weight": 4,
+   "dimensions": "22 x 25 x 17",
+   "stock": 95,
+   "images": [
+    "99ea264a1bad66ad081a4d57.webp",
+    "4e5ec22310d9a1dfcd86b08a.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-120",
+   "price": 2799,
+   "sale_price": 2399,
+   "highlights": "Brand: Vaseline\nLifetime warranty\nPackage size: 22 x 25 x 17 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Vaseline Men Body and Face Lotion"
+  },
+  {
+   "src_id": 6,
+   "name": "Calvin Klein CK One",
+   "brand": "Calvin Klein",
+   "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+   "warranty": "1 week warranty",
+   "weight": 7,
+   "dimensions": "29 x 21 x 28",
+   "stock": 30,
+   "images": [
+    "f03947615e7e566f447f6aeb.webp",
+    "9c6c10a170ae3d3bcec4a2ef.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-6",
+   "price": 13999,
+   "sale_price": null,
+   "highlights": "Brand: Calvin Klein\n1 week warranty\nPackage size: 29 x 21 x 28 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Calvin Klein CK One"
+  },
+  {
+   "src_id": 7,
+   "name": "Chanel Coco Noir Eau De",
+   "brand": "Chanel",
+   "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+   "warranty": "3 year warranty",
+   "weight": 7,
+   "dimensions": "25 x 26 x 26",
+   "stock": 58,
+   "images": [
+    "0f476643b958a763b10ccf63.webp",
+    "8ec6ce50ed844f62f09109a1.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-7",
+   "price": 36499,
+   "sale_price": 30499,
+   "highlights": "Brand: Chanel\n3 year warranty\nPackage size: 25 x 26 x 26 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Chanel Coco Noir Eau De"
+  },
+  {
+   "src_id": 8,
+   "name": "Dior J'adore",
+   "brand": "Dior",
+   "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+   "warranty": "1 week warranty",
+   "weight": 4,
+   "dimensions": "28 x 12 x 28",
+   "stock": 98,
+   "images": [
+    "bd94cbccda42699b8490af0b.webp",
+    "649d7a8fbbdfa854ea996fad.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-8",
+   "price": 24999,
+   "sale_price": 21499,
+   "highlights": "Brand: Dior\n1 week warranty\nPackage size: 28 x 12 x 28 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Dior J'adore"
+  },
+  {
+   "src_id": 9,
+   "name": "Dolce Shine Eau de",
+   "brand": "Dolce & Gabbana",
+   "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+   "warranty": "3 year warranty",
+   "weight": 6,
+   "dimensions": "27 x 18 x 30",
+   "stock": 30,
+   "images": [
+    "35e5eb250014b2d20912b4ff.webp",
+    "5c585fdfeaae46a1719aad7b.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-9",
+   "price": 19499,
+   "sale_price": null,
+   "highlights": "Brand: Dolce & Gabbana\n3 year warranty\nPackage size: 27 x 18 x 30 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Dolce Shine Eau de"
+  },
+  {
+   "src_id": 10,
+   "name": "Gucci Bloom Eau de",
+   "brand": "Gucci",
+   "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+   "warranty": "6 months warranty",
+   "weight": 7,
+   "dimensions": "21 x 11 x 22",
+   "stock": 91,
+   "images": [
+    "464953cc2c7ee50fe5629b5e.webp",
+    "b64e2f3efde8d495aa36c115.webp"
+   ],
+   "shop": "sana",
+   "category": "Beauty & Health",
+   "sku": "SMP-10",
+   "price": 22499,
+   "sale_price": 18999,
+   "highlights": "Brand: Gucci\n6 months warranty\nPackage size: 21 x 11 x 22 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Gucci Bloom Eau de"
+  },
+  {
+   "src_id": 83,
+   "name": "Blue & Black Check Shirt",
+   "brand": "Fashion Trends",
+   "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+   "warranty": "3 year warranty",
+   "weight": 4,
+   "dimensions": "27 x 29 x 24",
+   "stock": 38,
+   "images": [
+    "dba4f416fdcb7b177996aeaa.webp",
+    "e523de94508c804f7932322a.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-83",
+   "price": 8399,
+   "sale_price": 7099,
+   "highlights": "Brand: Fashion Trends\n3 year warranty\nPackage size: 27 x 29 x 24 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Blue & Black Check Shirt"
+  },
+  {
+   "src_id": 84,
+   "name": "Gigabyte Aorus Men Tshirt",
+   "brand": "Gigabyte",
+   "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+   "warranty": "3 year warranty",
+   "weight": 4,
+   "dimensions": "22 x 13 x 26",
+   "stock": 90,
+   "images": [
+    "17a27e5af685a4113de43fd8.webp",
+    "f431dc9f8160d38f4dbb9dd4.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-84",
+   "price": 6999,
+   "sale_price": null,
+   "highlights": "Brand: Gigabyte\n3 year warranty\nPackage size: 22 x 13 x 26 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Gigabyte Aorus Men Tshirt"
+  },
+  {
+   "src_id": 85,
+   "name": "Man Plaid Shirt",
+   "brand": "Classic Wear",
+   "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+   "warranty": "1 week warranty",
+   "weight": 3,
+   "dimensions": "9 x 11 x 6",
+   "stock": 82,
+   "images": [
+    "a283c6192425d0d841a142a5.webp",
+    "021e778933fb80e21e1eb076.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-85",
+   "price": 9799,
+   "sale_price": 7899,
+   "highlights": "Brand: Classic Wear\n1 week warranty\nPackage size: 9 x 11 x 6 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Man Plaid Shirt"
+  },
+  {
+   "src_id": 87,
+   "name": "Men Check Shirt",
+   "brand": "Urban Chic",
+   "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+   "warranty": "No warranty",
+   "weight": 10,
+   "dimensions": "23 x 27 x 7",
+   "stock": 95,
+   "images": [
+    "c0995dc98e6f4ae3a4f33641.webp",
+    "d35966db9a06e463c47e5140.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-87",
+   "price": 7849,
+   "sale_price": null,
+   "highlights": "Brand: Urban Chic\nPackage size: 23 x 27 x 7 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Men Check Shirt"
+  },
+  {
+   "src_id": 88,
+   "name": "Nike Air Jordan 1 Red And Black",
+   "brand": "Nike",
+   "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+   "warranty": "1 year warranty",
+   "weight": 3,
+   "dimensions": "17 x 27 x 10",
+   "stock": 30,
+   "images": [
+    "92e9c9c8e7b4c427e2b4ee43.webp",
+    "42a559bba2325594ab22c694.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-88",
+   "price": 41999,
+   "sale_price": null,
+   "highlights": "Brand: Nike\n1 year warranty\nPackage size: 17 x 27 x 10 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Nike Air Jordan 1 Red And Black"
+  },
+  {
+   "src_id": 90,
+   "name": "Puma Future Rider Trainers",
+   "brand": "Puma",
+   "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+   "warranty": "5 year warranty",
+   "weight": 6,
+   "dimensions": "17 x 23 x 16",
+   "stock": 90,
+   "images": [
+    "4ee944373cfcd7631110c34c.webp",
+    "889daec4a0cabefc626c61a1.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-90",
+   "price": 24999,
+   "sale_price": null,
+   "highlights": "Brand: Puma\n5 year warranty\nPackage size: 17 x 23 x 16 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Puma Future Rider Trainers"
+  },
+  {
+   "src_id": 91,
+   "name": "Sports Sneakers Off White & Red",
+   "brand": "Off White",
+   "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+   "warranty": "1 week warranty",
+   "weight": 7,
+   "dimensions": "14 x 13 x 23",
+   "stock": 30,
+   "images": [
+    "50c221b7a80bf378c3cdb00a.webp",
+    "db8fea7ce8590576a2073fd1.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-91",
+   "price": 33499,
+   "sale_price": null,
+   "highlights": "Brand: Off White\n1 week warranty\nPackage size: 14 x 13 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Sports Sneakers Off White & Red"
+  },
+  {
+   "src_id": 92,
+   "name": "Sports Sneakers Off White Red",
+   "brand": "Off White",
+   "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+   "warranty": "3 months warranty",
+   "weight": 9,
+   "dimensions": "21 x 29 x 10",
+   "stock": 62,
+   "images": [
+    "79399337262859ff642a8643.webp",
+    "c213d157ba18b5e6277aae56.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-92",
+   "price": 30999,
+   "sale_price": null,
+   "highlights": "Brand: Off White\n3 months warranty\nPackage size: 21 x 29 x 10 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Sports Sneakers Off White Red"
+  },
+  {
+   "src_id": 93,
+   "name": "Brown Leather Belt Watch",
+   "brand": "Fashion Timepieces",
+   "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+   "warranty": "1 year warranty",
+   "weight": 10,
+   "dimensions": "17 x 20 x 6",
+   "stock": 32,
+   "images": [
+    "0e317c23684347916b7b600f.webp",
+    "394f5995381535fe7dab1234.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-93",
+   "price": 24999,
+   "sale_price": null,
+   "highlights": "Brand: Fashion Timepieces\n1 year warranty\nPackage size: 17 x 20 x 6 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Brown Leather Belt Watch"
+  },
+  {
+   "src_id": 154,
+   "name": "Black Sun Glasses",
+   "brand": "Fashion Shades",
+   "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+   "warranty": "No warranty",
+   "weight": 1,
+   "dimensions": "19 x 10 x 16",
+   "stock": 60,
+   "images": [
+    "387009bb4b19c1e0c0413367.webp",
+    "b61428b17b34be93522e7b9f.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-154",
+   "price": 8399,
+   "sale_price": null,
+   "highlights": "Brand: Fashion Shades\nPackage size: 19 x 10 x 16 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Black Sun Glasses"
+  },
+  {
+   "src_id": 155,
+   "name": "Classic Sun Glasses",
+   "brand": "Fashion Shades",
+   "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+   "warranty": "6 months warranty",
+   "weight": 8,
+   "dimensions": "20 x 11 x 17",
+   "stock": 30,
+   "images": [
+    "bc2b73ad9990de066fe4ecec.webp",
+    "133ac1a80f1cafabaf59b752.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-155",
+   "price": 6999,
+   "sale_price": null,
+   "highlights": "Brand: Fashion Shades\n6 months warranty\nPackage size: 20 x 11 x 17 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Classic Sun Glasses"
+  },
+  {
+   "src_id": 156,
+   "name": "Green and Black Glasses",
+   "brand": "Fashion Shades",
+   "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+   "warranty": "1 year warranty",
+   "weight": 7,
+   "dimensions": "26 x 26 x 10",
+   "stock": 30,
+   "images": [
+    "b52d957c626a431333d04be8.webp",
+    "385b96195629115729accffc.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-156",
+   "price": 9799,
+   "sale_price": null,
+   "highlights": "Brand: Fashion Shades\n1 year warranty\nPackage size: 26 x 26 x 10 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Green and Black Glasses"
+  },
+  {
+   "src_id": 157,
+   "name": "Party Glasses",
+   "brand": "Fashion Fun",
+   "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+   "warranty": "3 months warranty",
+   "weight": 9,
+   "dimensions": "20 x 28 x 22",
+   "stock": 86,
+   "images": [
+    "bf913718d0b404398e6ef7fd.webp",
+    "72606866a56eaa15dc44783b.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-157",
+   "price": 5599,
+   "sale_price": null,
+   "highlights": "Brand: Fashion Fun\n3 months warranty\nPackage size: 20 x 28 x 22 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Party Glasses"
+  },
+  {
+   "src_id": 158,
+   "name": "Sunglasses",
+   "brand": "Fashion Shades",
+   "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+   "warranty": "3 year warranty",
+   "weight": 1,
+   "dimensions": "16 x 10 x 25",
+   "stock": 30,
+   "images": [
+    "1436cb137d6cfc7cd1fa6bfd.webp",
+    "8898a2dfe0c24ce54190c38c.webp"
+   ],
+   "shop": "urban",
+   "category": "Fashion",
+   "sku": "SMP-158",
+   "price": 6449,
+   "sale_price": null,
+   "highlights": "Brand: Fashion Shades\n3 year warranty\nPackage size: 16 x 10 x 25 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Sunglasses"
+  },
+  {
+   "src_id": 48,
+   "name": "Bamboo Spatula",
+   "brand": "",
+   "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+   "warranty": "1 month warranty",
+   "weight": 3,
+   "dimensions": "21 x 26 x 23",
+   "stock": 37,
+   "images": [
+    "e217cfdc77ee835029d9427c.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-48",
+   "price": 2249,
+   "sale_price": null,
+   "highlights": "1 month warranty\nPackage size: 21 x 26 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Bamboo Spatula"
+  },
+  {
+   "src_id": 50,
+   "name": "Black Whisk",
+   "brand": "",
+   "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+   "warranty": "3 months warranty",
+   "weight": 1,
+   "dimensions": "13 x 21 x 6",
+   "stock": 73,
+   "images": [
+    "b8b6aa491211a8e44ee4132f.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-50",
+   "price": 2799,
+   "sale_price": null,
+   "highlights": "3 months warranty\nPackage size: 13 x 21 x 6 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Black Whisk"
+  },
+  {
+   "src_id": 51,
+   "name": "Boxed Blender",
+   "brand": "",
+   "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+   "warranty": "5 year warranty",
+   "weight": 1,
+   "dimensions": "9 x 18 x 19",
+   "stock": 30,
+   "images": [
+    "8d4a7cea16fa76b32900ab90.webp",
+    "d1667191ee492ee8b12aad99.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-51",
+   "price": 10999,
+   "sale_price": null,
+   "highlights": "5 year warranty\nPackage size: 9 x 18 x 19 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Boxed Blender"
+  },
+  {
+   "src_id": 52,
+   "name": "Carbon Steel Wok",
+   "brand": "",
+   "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+   "warranty": "2 year warranty",
+   "weight": 2,
+   "dimensions": "28 x 10 x 8",
+   "stock": 40,
+   "images": [
+    "91d87746185ca4f4c91974f3.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-52",
+   "price": 8399,
+   "sale_price": null,
+   "highlights": "2 year warranty\nPackage size: 28 x 10 x 8 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Carbon Steel Wok"
+  },
+  {
+   "src_id": 53,
+   "name": "Chopping Board",
+   "brand": "",
+   "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
+   "warranty": "3 months warranty",
+   "weight": 2,
+   "dimensions": "16 x 9 x 7",
+   "stock": 30,
+   "images": [
+    "1eb9a5d7227fee42285b60b2.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-53",
+   "price": 3649,
+   "sale_price": null,
+   "highlights": "3 months warranty\nPackage size: 16 x 9 x 7 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Chopping Board"
+  },
+  {
+   "src_id": 54,
+   "name": "Citrus Squeezer Yellow",
+   "brand": "",
+   "description": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.",
+   "warranty": "2 year warranty",
+   "weight": 2,
+   "dimensions": "17 x 16 x 27",
+   "stock": 30,
+   "images": [
+    "767cfe1a39dc795b3bf57a27.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-54",
+   "price": 2499,
+   "sale_price": 2199,
+   "highlights": "2 year warranty\nPackage size: 17 x 16 x 27 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Citrus Squeezer Yellow"
+  },
+  {
+   "src_id": 56,
+   "name": "Electric Stove",
+   "brand": "",
+   "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
+   "warranty": "2 year warranty",
+   "weight": 5,
+   "dimensions": "24 x 27 x 23",
+   "stock": 30,
+   "images": [
+    "e1b876bc1e13369dbe941811.webp",
+    "42c2cedce7ab2de84c6467e2.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-56",
+   "price": 13999,
+   "sale_price": 11999,
+   "highlights": "2 year warranty\nPackage size: 24 x 27 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Electric Stove"
+  },
+  {
+   "src_id": 57,
+   "name": "Fine Mesh Strainer",
+   "brand": "",
+   "description": "The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh ensures efficient filtering for smooth cooking and baking.",
+   "warranty": "1 month warranty",
+   "weight": 9,
+   "dimensions": "18 x 16 x 13",
+   "stock": 85,
+   "images": [
+    "a3b30cd49f7f1c8f3dcf98fd.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-57",
+   "price": 2799,
+   "sale_price": null,
+   "highlights": "1 month warranty\nPackage size: 18 x 16 x 13 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Fine Mesh Strainer"
+  },
+  {
+   "src_id": 60,
+   "name": "Grater Black",
+   "brand": "",
+   "description": "The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sharp blades make food preparation efficient and easy.",
+   "warranty": "1 month warranty",
+   "weight": 3,
+   "dimensions": "6 x 25 x 23",
+   "stock": 84,
+   "images": [
+    "8b623fa2f0b9e4ac6c4078e8.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-60",
+   "price": 3099,
+   "sale_price": null,
+   "highlights": "1 month warranty\nPackage size: 6 x 25 x 23 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Grater Black"
+  },
+  {
+   "src_id": 61,
+   "name": "Hand Blender",
+   "brand": "",
+   "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.",
+   "warranty": "1 year warranty",
+   "weight": 5,
+   "dimensions": "27 x 24 x 21",
+   "stock": 84,
+   "images": [
+    "8c15aef1415f8b14f6558363.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-61",
+   "price": 9799,
+   "sale_price": 8149,
+   "highlights": "1 year warranty\nPackage size: 27 x 24 x 21 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Hand Blender"
+  },
+  {
+   "src_id": 63,
+   "name": "Kitchen Sieve",
+   "brand": "",
+   "description": "The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design ensures smooth results in your cooking and baking.",
+   "warranty": "1 month warranty",
+   "weight": 5,
+   "dimensions": "21 x 8 x 7",
+   "stock": 68,
+   "images": [
+    "53e50de4126bed96426bd8a9.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-63",
+   "price": 2249,
+   "sale_price": 1799,
+   "highlights": "1 month warranty\nPackage size: 21 x 8 x 7 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Kitchen Sieve"
+  },
+  {
+   "src_id": 64,
+   "name": "Knife",
+   "brand": "",
+   "description": "The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle make it a reliable choice for food preparation.",
+   "warranty": "1 month warranty",
+   "weight": 3,
+   "dimensions": "25 x 21 x 19",
+   "stock": 30,
+   "images": [
+    "55076fae8a7ed4fefa2d9913.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-64",
+   "price": 4199,
+   "sale_price": 3399,
+   "highlights": "1 month warranty\nPackage size: 25 x 21 x 19 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Knife"
+  },
+  {
+   "src_id": 65,
+   "name": "Lunch Box",
+   "brand": "",
+   "description": "The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.",
+   "warranty": "5 year warranty",
+   "weight": 9,
+   "dimensions": "12 x 8 x 19",
+   "stock": 94,
+   "images": [
+    "d448420dd21df2dd20ffd468.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-65",
+   "price": 3649,
+   "sale_price": null,
+   "highlights": "5 year warranty\nPackage size: 12 x 8 x 19 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Lunch Box"
+  },
+  {
+   "src_id": 66,
+   "name": "Microwave Oven",
+   "brand": "",
+   "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
+   "warranty": "1 year warranty",
+   "weight": 9,
+   "dimensions": "16 x 13 x 27",
+   "stock": 59,
+   "images": [
+    "ebf79d060000b767df3ed624.webp",
+    "a6c66760c0718a0e4196f116.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-66",
+   "price": 24999,
+   "sale_price": 21999,
+   "highlights": "1 year warranty\nPackage size: 16 x 13 x 27 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Microwave Oven"
+  },
+  {
+   "src_id": 67,
+   "name": "Mug Tree Stand",
+   "brand": "",
+   "description": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.",
+   "warranty": "1 year warranty",
+   "weight": 3,
+   "dimensions": "19 x 27 x 27",
+   "stock": 88,
+   "images": [
+    "66cf033bb6295ddbfbe961b7.webp",
+    "9ed8af2a0a55239a188f7e37.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-67",
+   "price": 4499,
+   "sale_price": null,
+   "highlights": "1 year warranty\nPackage size: 19 x 27 x 27 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Mug Tree Stand"
+  },
+  {
+   "src_id": 70,
+   "name": "Red Tongs",
+   "brand": "",
+   "description": "The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color adds a pop of excitement to your kitchen utensils.",
+   "warranty": "No warranty",
+   "weight": 7,
+   "dimensions": "23 x 17 x 26",
+   "stock": 82,
+   "images": [
+    "60a1ece13155062220528a60.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-70",
+   "price": 1949,
+   "sale_price": 1649,
+   "highlights": "Package size: 23 x 17 x 26 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Red Tongs"
+  },
+  {
+   "src_id": 71,
+   "name": "Silver Pot With Glass Cap",
+   "brand": "",
+   "description": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals. Its glass cap allows you to monitor cooking progress.",
+   "warranty": "1 year warranty",
+   "weight": 7,
+   "dimensions": "21 x 7 x 12",
+   "stock": 40,
+   "images": [
+    "87a5b21ee2ae2e7d670146fd.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-71",
+   "price": 10999,
+   "sale_price": null,
+   "highlights": "1 year warranty\nPackage size: 21 x 7 x 12 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Silver Pot With Glass Cap"
+  },
+  {
+   "src_id": 72,
+   "name": "Slotted Turner",
+   "brand": "",
+   "description": "The Slotted Turner is a kitchen utensil designed for flipping and turning food items. Its slotted design allows excess liquid to drain, making it ideal for frying and sautéing.",
+   "warranty": "Lifetime warranty",
+   "weight": 8,
+   "dimensions": "14 x 15 x 27",
+   "stock": 88,
+   "images": [
+    "289f02a5e369bdaeb84aa6a4.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-72",
+   "price": 2499,
+   "sale_price": 2199,
+   "highlights": "Lifetime warranty\nPackage size: 14 x 15 x 27 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Slotted Turner"
+  },
+  {
+   "src_id": 73,
+   "name": "Spice Rack",
+   "brand": "",
+   "description": "The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within reach and neatly arranged with this stylish spice rack.",
+   "warranty": "1 week warranty",
+   "weight": 7,
+   "dimensions": "28 x 26 x 22",
+   "stock": 79,
+   "images": [
+    "dbb533c9197c54d25f0f6e7b.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-73",
+   "price": 5599,
+   "sale_price": 4899,
+   "highlights": "1 week warranty\nPackage size: 28 x 26 x 22 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Spice Rack"
+  },
+  {
+   "src_id": 75,
+   "name": "Tray",
+   "brand": "",
+   "description": "The Tray is a functional and decorative item for serving snacks, appetizers, or drinks. Its stylish design makes it a versatile accessory for entertaining guests.",
+   "warranty": "5 year warranty",
+   "weight": 10,
+   "dimensions": "13 x 10 x 8",
+   "stock": 71,
+   "images": [
+    "7861b588ce559b71a3c210c9.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-75",
+   "price": 4749,
+   "sale_price": null,
+   "highlights": "5 year warranty\nPackage size: 13 x 10 x 8 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Tray"
+  },
+  {
+   "src_id": 76,
+   "name": "Wooden Rolling Pin",
+   "brand": "",
+   "description": "The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking. Its smooth surface and sturdy handles make it easy to achieve uniform thickness.",
+   "warranty": "3 year warranty",
+   "weight": 7,
+   "dimensions": "6 x 20 x 11",
+   "stock": 80,
+   "images": [
+    "f8e0738b3f8fadcb4b6b8313.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-76",
+   "price": 3349,
+   "sale_price": null,
+   "highlights": "3 year warranty\nPackage size: 6 x 20 x 11 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Wooden Rolling Pin"
+  },
+  {
+   "src_id": 77,
+   "name": "Yellow Peeler",
+   "brand": "",
+   "description": "The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease. Its bright yellow color adds a cheerful touch to your kitchen gadgets.",
+   "warranty": "1 month warranty",
+   "weight": 7,
+   "dimensions": "10 x 18 x 6",
+   "stock": 35,
+   "images": [
+    "4e7152c19f356fbdbc336198.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-77",
+   "price": 1699,
+   "sale_price": 1449,
+   "highlights": "1 month warranty\nPackage size: 10 x 18 x 6 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Yellow Peeler"
+  },
+  {
+   "src_id": 43,
+   "name": "Decoration Swing",
+   "brand": "",
+   "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+   "warranty": "1 week warranty",
+   "weight": 4,
+   "dimensions": "24 x 26 x 15",
+   "stock": 47,
+   "images": [
+    "b8ea48e6a754adeb600234cf.webp",
+    "c48cfd357eb25444d20e3198.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-43",
+   "price": 16999,
+   "sale_price": null,
+   "highlights": "1 week warranty\nPackage size: 24 x 26 x 15 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Decoration Swing"
+  },
+  {
+   "src_id": 44,
+   "name": "Family Tree Photo Frame",
+   "brand": "",
+   "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+   "warranty": "1 month warranty",
+   "weight": 1,
+   "dimensions": "17 x 29 x 15",
+   "stock": 77,
+   "images": [
+    "ba4caf30593d93605fe1ab9a.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-44",
+   "price": 8399,
+   "sale_price": 7149,
+   "highlights": "1 month warranty\nPackage size: 17 x 29 x 15 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Family Tree Photo Frame"
+  },
+  {
+   "src_id": 45,
+   "name": "House Showpiece Plant",
+   "brand": "",
+   "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+   "warranty": "1 year warranty",
+   "weight": 8,
+   "dimensions": "9 x 17 x 15",
+   "stock": 30,
+   "images": [
+    "d2a1e11b97a51d1720fc4b01.webp",
+    "a58389b961e281ca41c35ade.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-45",
+   "price": 10999,
+   "sale_price": null,
+   "highlights": "1 year warranty\nPackage size: 9 x 17 x 15 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x House Showpiece Plant"
+  },
+  {
+   "src_id": 46,
+   "name": "Plant Pot",
+   "brand": "",
+   "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+   "warranty": "Lifetime warranty",
+   "weight": 9,
+   "dimensions": "10 x 13 x 20",
+   "stock": 59,
+   "images": [
+    "807838288fb536acdb6dd565.webp",
+    "01e70416700532079057e622.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-46",
+   "price": 4199,
+   "sale_price": null,
+   "highlights": "Lifetime warranty\nPackage size: 10 x 13 x 20 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Plant Pot"
+  },
+  {
+   "src_id": 13,
+   "name": "Bedside Table African Cherry",
+   "brand": "Furniture Co.",
+   "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+   "warranty": "5 year warranty",
+   "weight": 2,
+   "dimensions": "13 x 27 x 25",
+   "stock": 64,
+   "images": [
+    "497b1f78fcccdc73948a24be.webp",
+    "acf774c65a657abbd520ba0a.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-13",
+   "price": 83999,
+   "sale_price": 67999,
+   "highlights": "Brand: Furniture Co.\n5 year warranty\nPackage size: 13 x 27 x 25 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Bedside Table African Cherry"
+  },
+  {
+   "src_id": 14,
+   "name": "Knoll Saarinen Executive Conference Chair",
+   "brand": "Knoll",
+   "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+   "warranty": "2 year warranty",
+   "weight": 10,
+   "dimensions": "14 x 6 x 8",
+   "stock": 30,
+   "images": [
+    "157cd4ad97b0841d1e580b14.webp",
+    "fb6c16cf381a0d699dddf3e7.webp"
+   ],
+   "shop": "nest",
+   "category": "Home & Kitchen",
+   "sku": "SMP-14",
+   "price": 139999,
+   "sale_price": null,
+   "highlights": "Brand: Knoll\n2 year warranty\nPackage size: 14 x 6 x 8 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Knoll Saarinen Executive Conference Chair"
+  },
+  {
+   "src_id": 16,
+   "name": "Apple",
+   "brand": "",
+   "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+   "warranty": "3 year warranty",
+   "weight": 9,
+   "dimensions": "14 x 10 x 11",
+   "stock": 30,
+   "images": [
+    "2aa11900a09fb10b81e8b97f.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-16",
+   "price": 559,
+   "sale_price": 489,
+   "highlights": "3 year warranty\nPackage size: 14 x 10 x 11 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Apple"
+  },
+  {
+   "src_id": 17,
+   "name": "Beef Steak",
+   "brand": "",
+   "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+   "warranty": "3 year warranty",
+   "weight": 10,
+   "dimensions": "19 x 19 x 6",
+   "stock": 86,
+   "images": [
+    "4c303afd1fbcefa5072da6b6.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-17",
+   "price": 3649,
+   "sale_price": null,
+   "highlights": "3 year warranty\nPackage size: 19 x 19 x 6 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Beef Steak"
+  },
+  {
+   "src_id": 19,
+   "name": "Chicken Meat",
+   "brand": "",
+   "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+   "warranty": "1 year warranty",
+   "weight": 1,
+   "dimensions": "11 x 16 x 22",
+   "stock": 97,
+   "images": [
+    "833083e979e13eda981c0db9.webp",
+    "2a18ad178af0e05c4adf1522.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-19",
+   "price": 2799,
+   "sale_price": 2399,
+   "highlights": "1 year warranty\nPackage size: 11 x 16 x 22 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Chicken Meat"
+  },
+  {
+   "src_id": 20,
+   "name": "Cooking Oil",
+   "brand": "",
+   "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+   "warranty": "Lifetime warranty",
+   "weight": 5,
+   "dimensions": "20 x 25 x 28",
+   "stock": 30,
+   "images": [
+    "11e2589fbd5358a83234ee46.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-20",
+   "price": 1399,
+   "sale_price": null,
+   "highlights": "Lifetime warranty\nPackage size: 20 x 25 x 28 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Cooking Oil"
+  },
+  {
+   "src_id": 21,
+   "name": "Cucumber",
+   "brand": "",
+   "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+   "warranty": "2 year warranty",
+   "weight": 4,
+   "dimensions": "13 x 21 x 28",
+   "stock": 84,
+   "images": [
+    "19804b7045cf97de2c23fccf.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-21",
+   "price": 419,
+   "sale_price": null,
+   "highlights": "2 year warranty\nPackage size: 13 x 21 x 28 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Cucumber"
+  },
+  {
+   "src_id": 23,
+   "name": "Eggs",
+   "brand": "",
+   "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+   "warranty": "1 week warranty",
+   "weight": 2,
+   "dimensions": "11 x 17 x 7",
+   "stock": 30,
+   "images": [
+    "27f371bef8c87a9492afc07a.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-23",
+   "price": 839,
+   "sale_price": null,
+   "highlights": "1 week warranty\nPackage size: 11 x 17 x 7 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Eggs"
+  },
+  {
+   "src_id": 24,
+   "name": "Fish Steak",
+   "brand": "",
+   "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+   "warranty": "1 month warranty",
+   "weight": 6,
+   "dimensions": "15 x 11 x 26",
+   "stock": 74,
+   "images": [
+    "994a33a9f6016518c3930bed.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-24",
+   "price": 4199,
+   "sale_price": null,
+   "highlights": "1 month warranty\nPackage size: 15 x 11 x 26 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Fish Steak"
+  },
+  {
+   "src_id": 25,
+   "name": "Green Bell Pepper",
+   "brand": "",
+   "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+   "warranty": "1 month warranty",
+   "weight": 2,
+   "dimensions": "15 x 14 x 27",
+   "stock": 33,
+   "images": [
+    "5c05f37e2cf8496ea648f8f1.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-25",
+   "price": 359,
+   "sale_price": null,
+   "highlights": "1 month warranty\nPackage size: 15 x 14 x 27 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Green Bell Pepper"
+  },
+  {
+   "src_id": 26,
+   "name": "Green Chili Pepper",
+   "brand": "",
+   "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+   "warranty": "2 year warranty",
+   "weight": 7,
+   "dimensions": "15 x 20 x 18",
+   "stock": 30,
+   "images": [
+    "af2a1461637a069b9553a4d2.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-26",
+   "price": 279,
+   "sale_price": null,
+   "highlights": "2 year warranty\nPackage size: 15 x 20 x 18 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Green Chili Pepper"
+  },
+  {
+   "src_id": 28,
+   "name": "Ice Cream",
+   "brand": "",
+   "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+   "warranty": "1 month warranty",
+   "weight": 1,
+   "dimensions": "15 x 24 x 15",
+   "stock": 30,
+   "images": [
+    "aa817f81cc2ef192008a5bb7.webp",
+    "7b876fe60b4dd70d3c8943d7.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-28",
+   "price": 1549,
+   "sale_price": null,
+   "highlights": "1 month warranty\nPackage size: 15 x 24 x 15 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Ice Cream"
+  },
+  {
+   "src_id": 29,
+   "name": "Juice",
+   "brand": "",
+   "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+   "warranty": "6 months warranty",
+   "weight": 1,
+   "dimensions": "19 x 28 x 21",
+   "stock": 50,
+   "images": [
+    "9bea0f3dd2f32012751a4820.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-29",
+   "price": 1099,
+   "sale_price": 979,
+   "highlights": "6 months warranty\nPackage size: 19 x 28 x 21 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Juice"
+  },
+  {
+   "src_id": 30,
+   "name": "Kiwi",
+   "brand": "",
+   "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+   "warranty": "6 months warranty",
+   "weight": 5,
+   "dimensions": "19 x 17 x 19",
+   "stock": 99,
+   "images": [
+    "5c4b6a56a1408c41c502037c.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-30",
+   "price": 699,
+   "sale_price": 589,
+   "highlights": "6 months warranty\nPackage size: 19 x 17 x 19 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Kiwi"
+  },
+  {
+   "src_id": 31,
+   "name": "Lemon",
+   "brand": "",
+   "description": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
+   "warranty": "No warranty",
+   "weight": 3,
+   "dimensions": "24 x 12 x 9",
+   "stock": 31,
+   "images": [
+    "a30a36832a0e63d13c1a3af1.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-31",
+   "price": 219,
+   "sale_price": null,
+   "highlights": "Package size: 24 x 12 x 9 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Lemon"
+  },
+  {
+   "src_id": 32,
+   "name": "Milk",
+   "brand": "",
+   "description": "Fresh and nutritious milk, a staple for various recipes and daily consumption.",
+   "warranty": "3 year warranty",
+   "weight": 5,
+   "dimensions": "13 x 11 x 16",
+   "stock": 30,
+   "images": [
+    "d3bc9e9aeb4ae7922ebcbbeb.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-32",
+   "price": 979,
+   "sale_price": 839,
+   "highlights": "3 year warranty\nPackage size: 13 x 11 x 16 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Milk"
+  },
+  {
+   "src_id": 33,
+   "name": "Mulberry",
+   "brand": "",
+   "description": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
+   "warranty": "2 year warranty",
+   "weight": 5,
+   "dimensions": "13 x 6 x 19",
+   "stock": 99,
+   "images": [
+    "a24c17162d63522d21117096.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-33",
+   "price": 1399,
+   "sale_price": 1199,
+   "highlights": "2 year warranty\nPackage size: 13 x 6 x 19 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Mulberry"
+  },
+  {
+   "src_id": 34,
+   "name": "Nescafe Coffee",
+   "brand": "",
+   "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+   "warranty": "1 year warranty",
+   "weight": 6,
+   "dimensions": "21 x 29 x 29",
+   "stock": 57,
+   "images": [
+    "db95a5caf186cda8fd15b072.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-34",
+   "price": 2249,
+   "sale_price": null,
+   "highlights": "1 year warranty\nPackage size: 21 x 29 x 29 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Nescafe Coffee"
+  },
+  {
+   "src_id": 35,
+   "name": "Potatoes",
+   "brand": "",
+   "description": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
+   "warranty": "3 year warranty",
+   "weight": 9,
+   "dimensions": "23 x 22 x 10",
+   "stock": 30,
+   "images": [
+    "88e53936422b64854f3663ff.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-35",
+   "price": 639,
+   "sale_price": null,
+   "highlights": "3 year warranty\nPackage size: 23 x 22 x 10 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Potatoes"
+  },
+  {
+   "src_id": 36,
+   "name": "Protein Powder",
+   "brand": "",
+   "description": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
+   "warranty": "1 week warranty",
+   "weight": 9,
+   "dimensions": "9 x 22 x 13",
+   "stock": 80,
+   "images": [
+    "63f1c0b02731d9e7298d5625.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-36",
+   "price": 5599,
+   "sale_price": null,
+   "highlights": "1 week warranty\nPackage size: 9 x 22 x 13 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Protein Powder"
+  },
+  {
+   "src_id": 37,
+   "name": "Red Onions",
+   "brand": "",
+   "description": "Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.",
+   "warranty": "1 month warranty",
+   "weight": 9,
+   "dimensions": "16 x 13 x 25",
+   "stock": 82,
+   "images": [
+    "0d1a7869ea006e863911bc2a.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-37",
+   "price": 559,
+   "sale_price": null,
+   "highlights": "1 month warranty\nPackage size: 16 x 13 x 25 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Red Onions"
+  },
+  {
+   "src_id": 38,
+   "name": "Rice",
+   "brand": "",
+   "description": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
+   "warranty": "6 months warranty",
+   "weight": 5,
+   "dimensions": "17 x 17 x 10",
+   "stock": 59,
+   "images": [
+    "86973c2126e8c64bef116509.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-38",
+   "price": 1699,
+   "sale_price": null,
+   "highlights": "6 months warranty\nPackage size: 17 x 17 x 10 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Rice"
+  },
+  {
+   "src_id": 39,
+   "name": "Soft Drinks",
+   "brand": "",
+   "description": "Assorted soft drinks in various flavors, perfect for refreshing beverages.",
+   "warranty": "6 months warranty",
+   "weight": 9,
+   "dimensions": "20 x 9 x 7",
+   "stock": 53,
+   "images": [
+    "1fcdc6dee444cf0b326d4a72.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-39",
+   "price": 559,
+   "sale_price": 459,
+   "highlights": "6 months warranty\nPackage size: 20 x 9 x 7 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Soft Drinks"
+  },
+  {
+   "src_id": 40,
+   "name": "Strawberry",
+   "brand": "",
+   "description": "Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.",
+   "warranty": "1 week warranty",
+   "weight": 1,
+   "dimensions": "28 x 29 x 21",
+   "stock": 46,
+   "images": [
+    "7ec20d18e730254255a0fd12.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-40",
+   "price": 1099,
+   "sale_price": null,
+   "highlights": "1 week warranty\nPackage size: 28 x 29 x 21 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Strawberry"
+  },
+  {
+   "src_id": 41,
+   "name": "Tissue Paper Box",
+   "brand": "",
+   "description": "Convenient tissue paper box for everyday use, providing soft and absorbent tissues.",
+   "warranty": "No warranty",
+   "weight": 1,
+   "dimensions": "19 x 12 x 18",
+   "stock": 86,
+   "images": [
+    "0d25f1852f849c360718c5da.webp",
+    "75803afa6437ff6b0e1cf4ea.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-41",
+   "price": 699,
+   "sale_price": 599,
+   "highlights": "Package size: 19 x 12 x 18 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Tissue Paper Box"
+  },
+  {
+   "src_id": 42,
+   "name": "Water",
+   "brand": "",
+   "description": "Pure and refreshing bottled water, essential for staying hydrated throughout the day.",
+   "warranty": "3 months warranty",
+   "weight": 4,
+   "dimensions": "18 x 18 x 7",
+   "stock": 53,
+   "images": [
+    "fbf4f8dc6e8a88cb65cec75f.webp"
+   ],
+   "shop": "basket",
+   "category": "Groceries",
+   "sku": "SMP-42",
+   "price": 279,
+   "sale_price": 239,
+   "highlights": "3 months warranty\nPackage size: 18 x 18 x 7 cm\nEasy 7-day returns\nCash on delivery available",
+   "box_contents": "1 x Water"
+  }
+ ],
+ "existing": {
+  "RT-CBL-001": {
+   "src_id": 104,
+   "name": null,
+   "brand": "Apple",
+   "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+   "warranty": "1 year warranty",
+   "weight": 1,
+   "dimensions": "14 x 6 x 26",
+   "stock": 31,
+   "images": [
+    "23583007c799b8810fbd1e12.webp",
+    "4b3d8e86de142652968841d2.webp"
+   ],
+   "category": null
+  },
+  "RT-EAR-002": {
+   "src_id": 107,
+   "name": null,
+   "brand": "Beats",
+   "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+   "warranty": "1 year warranty",
+   "weight": 8,
+   "dimensions": "18 x 23 x 26",
+   "stock": 50,
+   "images": [
+    "5f01f45da776e8388bb89225.webp"
+   ],
+   "category": null
+  },
+  "RT-SPK-003": {
+   "src_id": 103,
+   "name": null,
+   "brand": "Apple",
+   "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+   "warranty": "3 months warranty",
+   "weight": 10,
+   "dimensions": "16 x 20 x 29",
+   "stock": 30,
+   "images": [
+    "48e938110a7f6e807f63b689.webp"
+   ],
+   "category": null
+  },
+  "RT-PWB-004": {
+   "src_id": 105,
+   "name": null,
+   "brand": "Apple",
+   "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+   "warranty": "2 year warranty",
+   "weight": 6,
+   "dimensions": "15 x 20 x 12",
+   "stock": 30,
+   "images": [
+    "7c81e9761c3863f603bbc2e8.webp",
+    "88c8ef7ae07efa7b9cdf9a8e.webp"
+   ],
+   "category": null
+  },
+  "RT-BAT-005": {
+   "src_id": 143,
+   "name": null,
+   "brand": "",
+   "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+   "warranty": "1 year warranty",
+   "weight": 10,
+   "dimensions": "27 x 17 x 24",
+   "stock": 98,
+   "images": [
+    "bc1adc0be14b60be6e55aa33.webp"
+   ],
+   "category": null
+  },
+  "RT-GLS-006": {
+   "src_id": 108,
+   "name": "Silicone Phone Case with MagSafe",
+   "brand": "Apple",
+   "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
+   "warranty": "3 months warranty",
+   "weight": 7,
+   "dimensions": "12 x 24 x 11",
+   "stock": 69,
+   "images": [
+    "13efcf5ad7687b335dc27891.webp",
+    "9553ba403d66bbcdc395cc95.webp"
+   ],
+   "category": null
+  },
+  "RT-BLB-007": {
+   "src_id": 47,
+   "name": "LED Table Lamp 12W",
+   "brand": "",
+   "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+   "warranty": "3 months warranty",
+   "weight": 4,
+   "dimensions": "9 x 6 x 13",
+   "stock": 30,
+   "images": [
+    "983a31b60fd6ce4dce1aa39f.webp"
+   ],
+   "category": null
+  },
+  "SL-KRT-001": {
+   "src_id": 86,
+   "name": "Men Short Sleeve Shirt",
+   "brand": "Casual Comfort",
+   "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+   "warranty": "3 year warranty",
+   "weight": 2,
+   "dimensions": "5 x 10 x 17",
+   "stock": 30,
+   "images": [
+    "24faa106b43bb653eaa13b4a.webp",
+    "67553250c13471ece0942fac.webp"
+   ],
+   "category": null
+  },
+  "SL-LWN-002": {
+   "src_id": 164,
+   "name": "Ladies Gray Summer Dress",
+   "brand": "",
+   "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+   "warranty": "1 month warranty",
+   "weight": 1,
+   "dimensions": "12 x 19 x 26",
+   "stock": 55,
+   "images": [
+    "f7da961f7142544ad602d1cb.webp",
+    "82dc4df50914db715e016dfb.webp"
+   ],
+   "category": null
+  },
+  "SL-PAN-003": {
+   "src_id": 68,
+   "name": null,
+   "brand": "",
+   "description": "The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes. Its non-stick coating ensures easy food release and cleanup.",
+   "warranty": "1 year warranty",
+   "weight": 8,
+   "dimensions": "17 x 26 x 22",
+   "stock": 90,
+   "images": [
+    "8d336c8b3cbe0587d2ae4884.webp"
+   ],
+   "category": null
+  },
+  "SL-SRM-004": {
+   "src_id": 119,
+   "name": "Shea Butter Body Wash",
+   "brand": "Olay",
+   "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+   "warranty": "1 year warranty",
+   "weight": 4,
+   "dimensions": "25 x 12 x 28",
+   "stock": 34,
+   "images": [
+    "8a99dcf0a8380da082888bec.webp",
+    "eb0b4608134e1448cea596a9.webp"
+   ],
+   "category": null
+  },
+  "SL-BLK-005": {
+   "src_id": 163,
+   "name": "Girls Summer Dress",
+   "brand": "",
+   "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+   "warranty": "Lifetime warranty",
+   "weight": 5,
+   "dimensions": "26 x 10 x 21",
+   "stock": 43,
+   "images": [
+    "ff7eeba31cef8ba7bf50d92e.webp",
+    "96b090f3de749c3ce7189156.webp"
+   ],
+   "category": "Fashion"
+  },
+  "SL-HNY-006": {
+   "src_id": 27,
+   "name": null,
+   "brand": "",
+   "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+   "warranty": "1 month warranty",
+   "weight": 2,
+   "dimensions": "9 x 18 x 22",
+   "stock": 34,
+   "images": [
+    "dae43088f70610eea6a37f97.webp"
+   ],
+   "category": null
+  }
+ }
+}
